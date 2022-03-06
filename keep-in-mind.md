@@ -26,7 +26,7 @@ Solution: the vertex, is placed in the middle of the pixel:
 
 ![image](https://user-images.githubusercontent.com/5113053/156922067-031f2326-f2ba-4efd-ac1f-c2c0fd969209.png)
 
-Picon keep a SVG 8x8 grid in since floating point coordinate are possible.
+Picon keep a 8x8 SVG grid since floating-point coordinate are possible in SVG.
 This allows most coordinates to stay on 1 digit [0-8] those, saving space.
 
 # Icon Orientation
